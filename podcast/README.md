@@ -23,6 +23,7 @@ mention, and the agent can't know which names to treat carefully.
    you can. Put it in `podcast/transcripts/`.
 2. In Claude Code, run `/legal-review podcast/transcripts/ep12.txt`. You can also just ask:
    *"Have podcast legal counsel review ep12 before we publish."*
+   A thorough review, including the fact-check, takes about 10–20 minutes.
 3. Open the review in `podcast/reviews/` and work through **Required before publishing**,
    ticking off each item.
 4. After the edit, run it again on the edited transcript for sign-off. It checks the edit

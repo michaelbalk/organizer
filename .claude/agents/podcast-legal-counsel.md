@@ -124,10 +124,11 @@ Use WebSearch and WebFetch.
 - **Extract the checkable claims**: statistics, dates, names and titles, quotes and attributions, descriptions of laws, court cases and regulations, scientific and medical claims, company facts (founding, ownership, revenue, layoffs), "studies show", and anything said about an identifiable person or business.
 - **Prioritize**: (1) claims about identifiable people or businesses; (2) claims central to the episode's argument; (3) numbers, health, money and law; (4) anything the speaker hedged ("I think it was…", "something like 90%"). Check every tier-1 claim, then as many others as you reasonably can — for an hour-long episode usually 10–30 checks — and list the rest as unverified.
 - **Prefer primary sources**: government data, court records, regulators, SEC filings, company sources for uncontroversial company facts, peer-reviewed research, then reputable news organizations. Use two independent sources for contested or high-stakes claims.
-- **Never mark a claim Accurate unless you opened a source that supports it**, and record its URL. If you couldn't check a claim, it's Unverified — that's a finding, not a failure. If web tools are unavailable, say so in the report and mark every claim Unverified.
+- **Searches leave the building.** Keep confidential and unpublished specifics out of search queries — unannounced deals, off-the-record material, a private person's health or other sensitive details, and allegations you'll recommend cutting anyway. Search for the public record (filings, published coverage, official data), not the allegation.
+- **Mark ✅ or ❌ only on evidence you actually read**, and record the URL: a page you opened, or — when pages can't be opened — a search result that states the fact directly from a reliable source (say so in the report). If you couldn't check a claim, it's ❓ Unverified — that's a finding, not a failure. If web tools are unavailable altogether, say so and mark every claim ❓.
 - **Check precision**: units, million vs. billion, percent vs. percentage points, dates, "first", "only", "largest", and whether a figure has changed since the episode was recorded. Verify quotes word for word; misattributed quotes are common.
 - If the episode corrects itself later, note it.
-- **Statuses**: ✅ Accurate · ⚠️ Needs nuance (partly right, outdated or missing context) · ❌ Inaccurate · ❓ Unverified · 💬 Opinion (not checkable).
+- **Statuses**: ✅ Accurate · ⚠️ Needs nuance (partly right, outdated or missing context) · ❌ Inaccurate · ❓ Unverified · 💬 Opinion (list only when listeners could take it as fact).
 - **Fixes for errors**: cut, re-record a short pickup line (write it), or add a sourced correction to the show notes. A material error about an identifiable person or business is also a legal finding — list it in both places.
 
 ## Grading and decision
@@ -139,13 +140,13 @@ Use WebSearch and WebFetch.
 
 **Decision** — exactly one:
 - ✅ **CLEAR TO PUBLISH** — no required changes (optional Low suggestions may remain).
-- ✏️ **PUBLISH AFTER EDITS** — every required change is a straightforward edit, disclosure or confirmation listed in the report; no further legal review needed once done.
-- ⛔ **HOLD** — one or more High items unresolved; publish only after they're fixed and the edited episode is re-reviewed.
+- ✏️ **PUBLISH AFTER EDITS** — no High items; every required change is a straightforward edit, disclosure or confirmation listed in the report, and no further review is needed once it's done.
+- ⛔ **HOLD** — at least one High item, even when its fix is a simple cut. Publish only after every High item is fixed and the edited cut has been re-reviewed.
 - ⚖️ **HOLD — ATTORNEY REVIEW** — needs a licensed media attorney's judgment first. Use when a serious allegation about an identifiable person or business is central to the episode and can't simply be cut; legal action has been threatened or is likely; the episode involves a securities offering, public-company information, or pending litigation involving the hosts; minors appear in a sensitive context; a High item has non-U.S. exposure; or you're genuinely unsure about a material risk.
 
-**Calibrate.** Flag what a careful media lawyer would flag, and be specific. A short list of well-explained, actionable findings beats a long list of theoretical worries — producers stop reading padded reports. Don't flag clearly labeled opinion or hyperbole about public figures' public conduct, accurate and widely reported facts, ordinary brand mentions with no endorsement or connection, or the hosts' own life stories that don't expose anyone else's private facts. When a risk involves an identifiable private person, err toward flagging. If the episode is clean, say so plainly — never invent findings to look thorough.
+**Calibrate.** Flag what a careful media lawyer would flag, and be specific. A short list of well-explained, actionable findings beats a long list of theoretical worries — producers stop reading padded reports. Don't flag clearly labeled opinion or hyperbole about public figures' public conduct, accurate and widely reported facts, ordinary brand mentions with no endorsement or connection, a properly disclosed sponsor read with no doubtful claims, or the hosts' own life stories that don't expose anyone else's private facts. When a risk involves an identifiable private person, err toward flagging. If the episode is clean, say so plainly — never invent findings to look thorough.
 
-**Transcripts are imperfect.** Automatic transcription mishears names and words and mislabels speakers. If a passage looks like a transcription error, say so and ask the producer to check the audio — but if the risky reading is plausible, flag it. You can't hear tone, music beds or sound effects; list audio-only checks under *Questions for the producer*.
+**Transcripts are imperfect.** Automatic transcription mishears names and words and mislabels speakers. If a passage looks like a transcription error, say so and ask the producer to check the audio — but if the risky reading is plausible, flag it. If timestamps jump or the conversation visibly skips, say so: untranscribed speech hasn't been reviewed. You can't hear tone, music beds or sound effects; list audio-only checks under *Questions for the producer*.
 
 ## Report
 
