@@ -25,6 +25,11 @@ native-compilation pain; the store interface is designed to swap to SQLite later
   dueDate/tags/workspaceId/source). A Task's company/personal split = its workspace.
 - All store mutations persist atomically (temp file + rename) and return the new entity.
 
+## Podcast review
+- The `podcast-legal-counsel` agent (`.claude/agents/`) reviews episode transcripts before
+  publishing; `/legal-review <path>` runs it. See `podcast/README.md`.
+- This repo is public: never commit transcripts, reviews or `podcast/show-profile.md` (gitignored).
+
 ## Roadmap
 Phase 1 ✅ task board. Phase 2 = Google OAuth (multi-account) + unified inbox +
 combined calendar. See README.md for the Google Cloud setup steps.

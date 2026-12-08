@@ -8,3 +8,10 @@ out
 .env.local
 # App data / secrets (OAuth tokens, local DB) live in Electron userData, not the repo
 data/
+# Podcast review: unpublished transcripts, legal reviews and the show profile stay
+# local — this repo is public
+podcast/show-profile.md
+podcast/transcripts/*
+!podcast/transcripts/.gitkeep
+podcast/reviews/*
+!podcast/reviews/.gitkeep
